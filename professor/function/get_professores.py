@@ -30,7 +30,7 @@ def get_professores(turmas_map: dict) -> list[Professor]:
         __get_professor('patricia', 'mat', __get_turmas_17(), turmas_map, __get_disponibilidades_22(), 1),
         __get_professor('edson', 'hist', __get_turmas_04(), turmas_map, __get_disponibilidades_23(), 1),
         __get_professor('adriana', 'ingl', __get_turmas_18(), turmas_map, __get_disponibilidades_24(), 1),
-        __get_professor('camila', 'ingl', __get_turmas_19(), turmas_map, __get_disponibilidades_20(), 1),
+        __get_professor('camila ingl', 'ingl', __get_turmas_19(), turmas_map, __get_disponibilidades_20(), 1),
         __get_professor('luiz', 'ef', __get_turmas_04(), turmas_map, __get_disponibilidades_25(), 1),
         __get_professor('elaine', 'art', __get_turmas_04(), turmas_map, __get_disponibilidades_25(), 1),
         __get_professor('ju lima', 'geo', __get_turmas_04(), turmas_map, __get_disponibilidades_26(), 1),

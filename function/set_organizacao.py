@@ -19,15 +19,9 @@ from turma.function.write_file import write_file
 
 
 def set_organizacao(professores: List[Professor], turmas_map: dict, grade_template) -> None:
-    periodos_ordem = get_periodos_ordens()
     turnos_as_string: set[str] = set(map(lambda x: x.turno, turmas_map.values()))
-    grades_by_professor: List[dict] = []
 
-    for professor in professores:
-        grades_map: dict = __get_grades_by_professor(professor, turmas_map, periodos_ordem, turnos_as_string)
-        grades_by_professor.append({'professor_nome': professor.nome, 'grades': grades_map})
-
-    combined_grades =  get_combined_grades(grades_by_professor, turnos_as_string, turmas_map)
+    combined_grades = get_combined_grades(professores, turnos_as_string, turmas_map)
     limit = 1
     grades_to_fit = __get_grades_to_fit(combined_grades, limit)
 
